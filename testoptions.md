@@ -17,3 +17,4 @@ foo (Ring) := Function => opts->(rng)->
 
 foo(opts) -- error: boo unknown key or option
 ```
+now imagine that you will add a new option parameter...
